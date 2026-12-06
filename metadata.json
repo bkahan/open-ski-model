@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "builtAt": "2026-12-06T15:42:38.669Z",
+  "source": "https://tiles.openskimap.org",
+  "cellDeg": 1,
+  "cells": 2079,
+  "runs": 232351,
+  "lifts": 33429,
+  "skiAreas": 12471,
+  "runsKept": 110912,
+  "liftsKept": 31023,
+  "skiAreasKept": 4879,
+  "attribution": "Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who's On First, © Mapterhorn"
+}
